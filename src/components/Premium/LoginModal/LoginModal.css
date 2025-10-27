@@ -1,0 +1,64 @@
+/* Fondo translúcido principal (solo 1 capa visual) */
+.login-card {
+  backdrop-filter: blur(14px);
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+/* Tabs */
+.tab-btn {
+  background: none;
+  border: none;
+  font-weight: 600;
+  font-size: 1rem;
+  padding-bottom: 6px;
+  position: relative;
+  color: #555;
+  transition: all 0.3s ease;
+}
+
+.tab-btn.active {
+  color: #0d6efd;
+}
+
+.tab-btn.active::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: #0d6efd;
+  border-radius: 2px;
+}
+
+.tab-btn:hover {
+  color: #0d6efd;
+}
+
+/* Animaciones suaves */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.4s ease forwards;
+}
+
+.fade-container {
+  min-height: 240px; /* mantiene tamaño fijo */
+  transition: all 0.3s ease;
+}

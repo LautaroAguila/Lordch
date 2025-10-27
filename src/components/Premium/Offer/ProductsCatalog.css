@@ -1,0 +1,10 @@
+.product-card {
+  transition: transform 0.2s ease-in-out;
+}
+.product-card:hover {
+  transform: translateY(-5px);
+}
+.add-card:hover {
+  background: rgba(220, 220, 220, 0.8);
+  border-color: #555;
+}
